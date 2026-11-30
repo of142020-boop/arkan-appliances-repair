@@ -1,13 +1,15 @@
+import managedContact from './managed-contact.json';
+
 export const SITE = {
   brandName: 'أركان',
   brandFullName: 'أركان لصيانة الأجهزة المنزلية الكهربائية في مصر',
   brandEn: 'ARKAN CARE',
   domain: 'https://arkan-appliances-repair.vercel.app',
-  // رقم تجريبي موحّد — عدّله هنا فقط ليتحدث في كامل الموقع والروابط والـ Schema
-  phoneDisplay: '0100 000 0000',
-  phoneHref: 'tel:+201000000000',
-  whatsappNumber: '201000000000',
-  email: 'info@arkan-care.eg',
+  // تُدار بيانات التواصل من لوحة site-manager.
+  phoneDisplay: managedContact.phoneDisplay,
+  phoneHref: `tel:${managedContact.phoneE164}`,
+  whatsappNumber: managedContact.whatsapp,
+  email: managedContact.email,
   workingHours: 'يومياً من 8 صباحاً حتى 12 منتصف الليل (طوال أيام الأسبوع)',
   locationLabel: 'القاهرة • الجيزة • الإسكندرية • جميع محافظات مصر',
   defaultOgImage: '/images/hero-home-appliances-repair.webp',

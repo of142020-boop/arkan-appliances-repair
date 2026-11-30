@@ -48,7 +48,7 @@ const baseSchemas: Record<string, unknown>[] = [
     alternateName: SITE.brandName,
     url: SITE.domain,
     image: `${SITE.domain}${SITE.defaultOgImage}`,
-    telephone: '+201000000000',
+    telephone: SITE.phoneHref.replace('tel:', ''),
     email: SITE.email,
     priceRange: '$$',
     areaServed: {
